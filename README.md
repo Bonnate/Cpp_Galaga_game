@@ -1,3 +1,5 @@
+> **Console Galaga (C++)**: a two-player shooter that runs in the Windows console.
+
 > C++로 구현하여 만든 콘솔 기반 슈팅 게임입니다. <br>
 > 대학교 2학년 1학기에 과제를 통해 생애 처음으로 만든 게임입니다.  <br>
 > 로컬 2인 플레이를 지원하는 간단한 게임입니다.
